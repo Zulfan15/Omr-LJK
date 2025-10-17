@@ -1,0 +1,10 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/answer-key": "pages/answer-key.js",
+  "/upload": "pages/upload.js",
+  "/results": "pages/results.js",
+  "/config": "pages/config.js",
+  "/": "pages/index.js"
+}
